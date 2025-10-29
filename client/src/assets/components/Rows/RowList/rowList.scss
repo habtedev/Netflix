@@ -1,0 +1,28 @@
+.row_list {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding: 2rem 2rem;
+  background-color: #111;
+
+  @media (max-width: 1024px) {
+    padding: 1.5rem 1.5rem;
+    gap: 2rem;
+  }
+
+  @media (max-width: 768px) {
+    padding: 1rem 1rem;
+    gap: 1.5rem;
+  }
+
+  @media (max-width: 480px) {
+    padding: 0.8rem 0.5rem;
+    gap: 1rem;
+  }
+
+  .row_list_empty {
+    color: #aaa;
+    text-align: center;
+    margin: 2rem 0;
+  }
+}

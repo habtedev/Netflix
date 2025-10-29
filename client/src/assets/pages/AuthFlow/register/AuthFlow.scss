@@ -1,0 +1,262 @@
+.authflow-header-right-corner {
+  position: absolute;
+  top: 32px;
+  right: 48px;
+  z-index: 10;
+}
+.authflow-signin-corner {
+  background: linear-gradient(90deg, #e50914 0%, #b81d24 100%);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 32px;
+  font-weight: bold;
+  font-size: 1.1em;
+  cursor: pointer;
+  transition: background 0.3s, box-shadow 0.3s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  margin: 0 0 0 16px;
+}
+.authflow-signin-corner:hover {
+  background: linear-gradient(90deg, #b81d24 0%, #e50914 100%);
+  box-shadow: 0 4px 16px rgba(229,9,20,0.18);
+}
+.landing_content h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #fff;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.landing_content h5 {
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #fff;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.authflow-inline {
+  display: flex;
+  gap: 0;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+}
+
+.authflow-inline input[type="email"] {
+  flex: 1;
+  min-width: 0;
+  padding: 1rem;
+  font-size: 1.1rem;
+  border-radius: 1rem;
+  background: #222;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.674);
+}
+
+.authflow-inline input[type="password"] {
+  flex: 1;
+  min-width: 0;
+  padding: 1rem;
+  font-size: 1.1rem;
+  border-radius: 1rem;
+  background: #222;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.674);
+}
+.authflow-inline input[type="text"] {
+  flex: 1;
+  min-width: 0;
+  padding: 1rem;
+  font-size: 1.1rem;
+  border-radius: 1rem;
+  background: #222;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.674);
+}
+
+.authflow-inline button {
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  background: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 0 0.25rem 0.25rem 0;
+  cursor: pointer;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.authflow-inline button:hover {
+  background: #f40612;
+}
+.authflow-form button,
+.authflow-inline button {
+  margin-left: 8px;
+  margin-right: 8px;
+}
+.authflow-divider {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, #e50914 0%, #221f1f 100%);
+  margin: 0 20rem 0 0;
+  width: 100%;
+  border-radius: 2px;
+  opacity: 0.7;
+}
+// Flex container for inline email input and button
+.authflow-inline {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+}
+.authflow-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -2;
+}
+.authflow-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.authflow-container h1{
+  font-size: 2.9rem;
+}
+
+.authflow-blur {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+.authflow-container {
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+  background: rgba(0,0,0,0.5);
+  /* backdrop-filter: blur(6px); */
+  z-index: -1;
+}
+.authflow-form {
+  // background: rgba(0,0,0,0.85);
+  padding: 2rem 2.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.5);
+  color: #fff;
+  width: 550px;
+.authflow-form {
+  margin: 0 auto;
+  padding: 2rem 2.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.5);
+  color: #fff;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.authflow-form label {
+  font-size: 1.1rem;
+  margin-bottom: 0.3rem;
+}
+.authflow-form input {
+.authflow-divider {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, #e50914 0%, #221f1f 100%);
+  width: 100vw;
+  border-radius: 2px;
+  opacity: 0.7;
+  z-index: 100;
+}
+  color: #fff;
+  background-color: black;
+  padding: 0.9rem;
+  border-radius: 4px;
+  border:1px solid white;
+   display: flex;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  font-size: 1.5rem;
+}
+.authflow-inline {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+}
+.authflow-inline input[type="email"] {
+  flex: 1;
+  min-width: 0;
+}
+.authflow-form input:focus {
+  border: 2px solid white;
+}
+.authflow-form button {
+   white-space: nowrap;
+  background: #e50914;
+  color: #fff;
+  border: none;
+  padding: 0.9rem 1rem;
+  font-size: 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background 0.2s;
+}
+.authflow-form button:hover {
+  background: #af0a13cf;
+}
+.error {
+  color: #ff5252;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+.authflow-back-btn-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.authflow-back-btn {
+  width: 140px;
+  padding: 0.7rem 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  background: #222;
+  color: #fff;
+  border: 1px solid #e50914;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 0 auto 0.5rem auto;
+  transition: background 0.2s, color 0.2s;
+}
+.authflow-back-btn:hover {
+  background: #e50914;
+  color: #fff;
+}

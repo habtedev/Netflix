@@ -1,0 +1,48 @@
+.searchbar-container {
+  width: 100%;
+  max-width: 400px;
+  margin: 24px auto;
+  background: #222;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  padding: 18px 20px;
+}
+
+.searchbar-input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  background: #181818;
+  color: #fff;
+  margin-bottom: 12px;
+  outline: none;
+  transition: box-shadow 0.2s;
+}
+.searchbar-input:focus {
+  box-shadow: 0 0 0 2px #e50914;
+}
+
+.searchbar-results {
+  margin-top: 8px;
+}
+.searchbar-user {
+  padding: 8px 0;
+  border-bottom: 1px solid #333;
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+}
+.searchbar-name {
+  font-weight: 600;
+}
+.searchbar-email {
+  font-size: 0.95em;
+  color: #aaa;
+}
+.searchbar-notfound {
+  color: #e50914;
+  text-align: center;
+  padding: 10px 0;
+}

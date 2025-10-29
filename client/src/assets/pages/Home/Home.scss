@@ -1,0 +1,46 @@
+.home_container {
+  background-color: #141414; // Netflix dark background
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.home_banner {
+  margin-top: 100px; // offset fixed header
+}
+
+.home_content {
+  flex: 1;
+  padding: 20px;
+
+  @media (max-width: 768px) {
+    padding: 12px;
+  }
+}
+
+/* Button */
+.authflow_btn {
+  margin: 40px auto;
+  display: block;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fff;
+  background: #e50914;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+
+  &:hover {
+    background: #f40612;
+    transform: scale(1.05);
+  }
+
+  @media (max-width: 768px) {
+    width: 90%;
+    font-size: 0.95rem;
+    padding: 10px;
+  }
+}

@@ -1,0 +1,104 @@
+$bg: #0f0f0f;
+$accent: #e50914;
+$muted: #bdbdbd;
+
+.loader.fullscreen {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, rgba(0,0,0,0.95), rgba(0,0,0,0.9));
+  z-index: 2000;
+  pointer-events: auto;
+}
+
+.loader.inline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  pointer-events: none;
+}
+
+.loader_inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  transform-origin: center;
+}
+
+.loader_logo_wrap {
+  width: 90px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  filter: drop-shadow(0 8px 20px rgba(0,0,0,0.6));
+  animation: logoFloat 1.8s ease-in-out infinite;
+}
+
+.loader_logo {
+  width: 100%;
+  height: auto;
+  transform-origin: center;
+  animation: logoPulse 1.6s cubic-bezier(.2,.9,.3,1) infinite;
+}
+
+.loader_bars {
+  display: flex;
+  gap: 6px;
+  align-items: flex-end;
+  height: 18px;
+}
+
+.bar {
+  width: 6px;
+  height: 6px;
+  background: $accent;
+  border-radius: 2px;
+  transform-origin: bottom;
+  opacity: 0.95;
+}
+
+@keyframes barPulse {
+  0% { transform: scaleY(0.25); opacity: 0.7; }
+  50% { transform: scaleY(1.25); opacity: 1; }
+  100% { transform: scaleY(0.25); opacity: 0.7; }
+}
+
+.bar.b1 { animation: barPulse 1s ease-in-out 0s infinite; }
+.bar.b2 { animation: barPulse 1s ease-in-out 0.12s infinite; }
+.bar.b3 { animation: barPulse 1s ease-in-out 0.24s infinite; }
+.bar.b4 { animation: barPulse 1s ease-in-out 0.36s infinite; }
+.bar.b5 { animation: barPulse 1s ease-in-out 0.48s infinite; }
+
+@keyframes logoFloat {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes logoPulse {
+  0% { transform: scale(1); filter: saturate(0.95); }
+  50% { transform: scale(1.04); filter: saturate(1.15); }
+  100% { transform: scale(1); filter: saturate(0.95); }
+}
+
+.loader_message {
+  font-size: 0.9rem;
+  color: $muted;
+  opacity: 0.95;
+  margin-top: 0;
+}
+
+.loader.inline .loader_logo_wrap { width: 36px; height: 12px; }
+.loader.inline .loader_bars { height: 10px; gap: 4px; }
+.loader.inline .bar { width: 4px; border-radius: 2px; }
+.loader.inline .loader_message { display: none; }
+
+@media (max-width: 480px) {
+  .loader_inner { gap: 12px; }
+  .loader_logo_wrap { width: 80px; }
+}
